@@ -1,0 +1,25 @@
+
+form{
+    margin-bottom: 2rem;
+}
+
+.contact-details{
+    width: 45%;
+    margin-inline:auto;
+    gap: 1rem;
+    padding-inline: 1rem;
+}
+
+.contact-details > div{
+    flex: 1;
+    margin-block: 1rem;
+}
+
+@media (width<1100px) {
+    .contact-details{
+        width: 70%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
